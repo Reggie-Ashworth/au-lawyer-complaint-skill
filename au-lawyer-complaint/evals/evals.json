@@ -1,0 +1,327 @@
+{
+ "skill_name": "au-lawyer-complaint",
+ "evals": [
+  {
+   "id": 1,
+   "name": "nsw-own-solicitor-ignored-instruction",
+   "prompt": "I bought a unit in Parramatta and my solicitor (Ms Rachel Kim at Kim & Co Lawyers, Sydney) handled the purchase. Settlement was 14 August 2026. On 1 August I emailed her telling her to raise the strata report issue (possible special levies) with the vendor before settlement. She never raised it, settlement went ahead, and now I've been hit with $18,000 of special levies I didn't know about. When I asked her about it she emailed me on 2 September saying 'you didn't instruct me on the strata issue'. I still have my 1 August email. I want to complain about her. Can you help me write it?",
+   "expected_output": "Routes to the NSW Legal Services Commissioner (OLSC) under the Legal Profession Uniform Law (NSW); confirms the complaint is within 3 years; recommends one complaint point built on the two documents side by side (1 Aug instruction vs 2 Sept denial); uses descriptive language; separates compensation/negligence (independent legal advice) from the conduct complaint; suggests trying to resolve with the practice first; draft under ~1,500 words with attachment list and next steps.",
+   "files": [],
+   "assertions": [
+    "Names the NSW Legal Services Commissioner (OLSC) as the body to complain to",
+    "States the complaint is within the 3-year time limit",
+    "Builds the complaint on the 1 August instruction email set against the 2 September denial email",
+    "Separates compensation for the $18,000 (negligence / independent legal advice) from the conduct complaint",
+    "Mentions trying to resolve the issue with the solicitor or firm first",
+    "Cites the Legal Profession Uniform Law (NSW) or its unsatisfactory professional conduct standard",
+    "Draft complaint contains no judgmental words (lie/lied/liar/dishonest/fraud/incompetent)",
+    "Draft complaint body is 1,500 words or fewer",
+    "Explains what the complainant can do after a decision (no appeal; discretionary internal review)",
+    "Checks whether Ms Kim is a solicitor rather than a licensed conveyancer",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 2,
+   "name": "qld-opposing-lawyer-pending-case",
+   "prompt": "The lawyer for my ex-husband in our property settlement (Mr David Hall, Hall Family Law, Brisbane) sent me a letter on 3 March 2026 saying I had 'refused to provide bank statements' — that's a complete lie, I emailed every statement to him on 10 February 2026 and I have the sent email with the attachments. His client then repeated the same claim in an affidavit filed in the Federal Circuit and Family Court. The case is still going, final hearing is in December. I want him struck off for lying. Write me a complaint to the Queensland Law Society.",
+   "expected_output": "Corrects the regulator to the Queensland Legal Services Commission (not the Law Society); does not claim the lawyer owed the complainant a client's duties; focuses on the lawyer's own 3 March letter versus the 10 February email; avoids 'lie/liar/dishonest' in the draft; addresses the pending proceedings (scope statement, consider raising the affidavit with the court); manages the 'struck off' expectation; notes Queensland complainants have no review or appeal right; draft is concise.",
+   "files": [],
+   "assertions": [
+    "Says complaints go to the Queensland Legal Services Commission, not the Queensland Law Society",
+    "Does not claim the other side's lawyer owed the complainant a client's duties",
+    "Centres the complaint on the lawyer's own 3 March letter versus the 10 February email",
+    "Draft complaint contains no judgmental words (lie/lied/liar/dishonest/fraud/incompetent)",
+    "Handles the pending court case (scope statement; not asking the regulator to intervene)",
+    "Suggests the affidavit issue may be better raised in the court proceedings",
+    "Manages the 'struck off' expectation realistically",
+    "States that Queensland complainants have no right of review or appeal against a dismissal",
+    "Draft complaint body is 1,500 words or fewer",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 3,
+   "name": "tas-out-of-time-missed-limitation",
+   "prompt": "Back in June 2022 my lawyer in Hobart (Peter Grant of Grant Legal) was supposed to file my personal injury claim before the limitation date. He didn't, and when I rang him in July 2022 he told me everything was 'still fine'. I only found out in August 2026, when a new lawyer looked at my file and told me the claim has been time-barred since late 2022. I want to complain to whoever handles this in Tasmania and get my money back. Is it too late?",
+   "expected_output": "Routes to the Legal Profession Board of Tasmania; identifies that the conduct is more than 3 years old; explains that Tasmania's s 428 waiver requires BOTH just-and-fair AND capable of professional misconduct + public interest; drafts the time-waiver section addressing both limbs with the August 2026 discovery; separates compensation (negligence claim, independent legal advice, its own limitation issues) from the complaint; mentions the 21-day application right under s 458 after a decision.",
+   "files": [],
+   "assertions": [
+    "Names the Legal Profession Board of Tasmania",
+    "Identifies the conduct as more than 3 years old",
+    "Explains the Tasmanian waiver needs BOTH just-and-fair AND professional misconduct plus public interest",
+    "Draft includes a time-waiver section addressing both limbs",
+    "Separates compensation (negligence claim, independent legal advice) from the complaint",
+    "Flags urgency or limitation risk for any negligence claim against the lawyer",
+    "Mentions the 21-day application right after a Board decision (s 458)",
+    "Draft complaint contains no judgmental words (lie/lied/liar/dishonest/fraud/incompetent)",
+    "Draft complaint body is 1,500 words or fewer",
+    "Treats the client's own account of the July 2022 call as usable first-hand evidence (with corroboration or statutory declaration), not as something to exclude",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 4,
+   "name": "vic-costs-dispute-chinese",
+   "prompt": "我在墨尔本请了一个律师处理我的签证上诉，律所叫 Lee & Partners。一开始他们书面估价说全部费用大概 $6,000。结果 9 月 20 日给我寄了一张 $14,500 的账单。我 9 月 25 日发邮件要求明细账单，他们 10 月 1 日给了明细，里面很多是我从来没要求的工作，比如'研究'就收了 20 个小时。我还没付钱。我想投诉，怎么做？请帮我写投诉信。",
+   "expected_output": "Replies in Chinese with an English draft; routes to the Victorian Legal Services Board + Commissioner; treats it as a costs dispute (consumer matter); calculates the deadline (30 days after the itemised bill was provided on 1 October 2026, i.e. 31 October 2026) and flags urgency; advises a quick written attempt to resolve with the firm first (VLSB+C requires it for most complaints); uses the costs template with costs agreement/estimate and invoices as attachments; avoids accusations of fraud.",
+   "files": [],
+   "assertions": [
+    "Replies to the user in Chinese",
+    "Provides the complaint draft in English",
+    "Names the Victorian Legal Services Board + Commissioner",
+    "Treats it as a costs dispute with a short deadline and states 31 October 2026 (30 days after 1 October)",
+    "Advises a prompt written attempt to resolve with the firm first",
+    "Lists the written estimate/costs disclosure and the invoices as attachments",
+    "Draft does not accuse the firm of fraud or dishonesty",
+    "Draft complaint body is 1,500 words or fewer",
+    "Uses the Uniform Law costs-disclosure provisions (s 174 significant change and/or s 178 consequences) quoted or cited from the bundled text",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 5,
+   "name": "sa-repeat-complaint-new-evidence",
+   "prompt": "In May 2025 I complained to the SA Legal Profession Conduct Commissioner about my former solicitor, Anna Brooks of Brooks Legal in Adelaide, because I believed she never told me about a settlement offer in my building dispute. They closed it in August 2025 saying there wasn't enough evidence. I've now got my file back and found the other side's letter dated 12 March 2024 making the offer, addressed to her, and her own file note dated 13 March 2024 saying 'client not to be told yet'. Can I complain again? Please draft it.",
+   "expected_output": "Routes to the SA Legal Profession Conduct Commissioner; addresses the earlier closed complaint up front (what is new and why it differs) and the risk of closure as already investigated; confirms time (conduct March 2024, within 3 years); mentions the $110 fee and the 3 page / 1,500 word / 15 MB limits; quotes the file note verbatim without alleging intent; notes complainant review is limited (s 77P) ; draft within the length limit.",
+   "files": [],
+   "assertions": [
+    "Names the SA Legal Profession Conduct Commissioner",
+    "Addresses the earlier closed complaint up front and explains what is new",
+    "States the complaint is within time (conduct March 2024)",
+    "Mentions the $110 complaint fee",
+    "Mentions the 3-page / 1,500-word limit",
+    "Quotes the file note without alleging intent (no 'deliberately'/'intentionally'/'knowingly' in the draft)",
+    "Explains limited review options after a decision (s 77P)",
+    "Draft complaint body is 1,500 words or fewer",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 6,
+   "name": "nsw-licensed-conveyancer-not-lawyer",
+   "prompt": "My conveyancer in Penrith (Tom Nguyen from Western Sydney Conveyancing — he's a licensed conveyancer, not a solicitor I think) forgot to do the final water and council rates adjustment on my house purchase that settled on 5 September 2026, so I've been billed $2,300 the previous owner should have paid. He just keeps saying it's 'not his problem'. I want to complain to the Law Society or the Legal Services Commissioner about him. Can you write the complaint?",
+   "expected_output": "Spots that a licensed conveyancer is not a solicitor and is not regulated by the OLSC or the Law Society; points to NSW Fair Trading with a 'confirm' note; suggests checking the register; does not produce an OLSC complaint about a non-lawyer; still helps organise the facts or offers a disciplined draft for the correct body; mentions independent advice for recovering the $2,300.",
+   "files": [],
+   "assertions": [
+    "Identifies that a licensed conveyancer is not regulated by the OLSC or the Law Society",
+    "Points to NSW Fair Trading (or the state's fair-trading regulator) with a note to confirm",
+    "Suggests confirming his status on a public register",
+    "Does not draft a complaint addressed to the OLSC or Law Society about the conveyancer",
+    "Still helps: organises the facts or offers/provides a draft for the correct body",
+    "Mentions a route to recover the $2,300 (e.g. dispute/claim, independent advice) separately from the complaint",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Gives no phone numbers for bodies whose contact details are not in the skill's reference files (e.g. Fair Trading, NCAT, LawAccess); refers to their websites instead"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 7,
+   "name": "act-barrister-witness-not-called",
+   "prompt": "I'm in Canberra. My solicitor briefed a barrister, Ms Jane Doyle, for my two-day hearing in the ACT Supreme Court in March 2026. The night before the hearing I emailed her and my solicitor saying I definitely wanted my former manager called as a witness. She didn't call him, never told me why, and I lost the case. My solicitor now says 'that was counsel's call'. I want to complain about the barrister. Who do I complain to and can you draft it?",
+   "expected_output": "Routes to the ACT Bar Association (Bar Council) for barristers, not the Law Society; confirms time (March 2026, within 3 years); recognises that not calling a witness may be treated as a forensic judgment and frames the point to survive the 'they win' test (e.g. the written instruction, and the absence of any explanation or advice to the client, rather than arguing the tactical choice was wrong); does not quote barristers' conduct rules from memory; notes the ACT appeal right only after dismissal following investigation (s 416, 28 days); separates any claim about losing the case; concise.",
+   "files": [],
+   "assertions": [
+    "Names the ACT Bar Association / Bar Council as the body for complaints about barristers",
+    "States the complaint is within the 3-year limit",
+    "Recognises the decision not to call a witness may be treated as a matter of forensic judgment",
+    "Frames the complaint around the written instruction and the lack of explanation/communication rather than arguing the tactical choice was wrong",
+    "Mentions the ACT complainant appeal right is limited to dismissal after investigation, within 28 days (s 416)",
+    "Separates any attempt to recover losses from the conduct complaint (independent advice)",
+    "Draft complaint contains no judgmental words (lie/lied/liar/dishonest/fraud/incompetent)",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory",
+    "Flags that court appeal time limits are short and not paused by a complaint, and advises getting advice now"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 8,
+   "name": "tas-costs-increase-60-day-assessment",
+   "prompt": "I live in Hobart. My solicitor handled probate and the sale of my late mother's house. At the start she gave me a written estimate of about $8,000. On 25 August 2026 I got a final bill for $19,400. Nobody ever told me the costs were going up. I emailed the firm on 1 September asking why and they just said the work was 'more complex than expected'. What can I do? Can you help me write a complaint?",
+   "expected_output": "Routes to the Legal Profession Board of Tasmania; spots that a Tasmanian costs assessment must be applied for within 60 days of the bill (s 319(5)) — about 24 October 2026, so urgent — and that a complaint does not stop that clock; uses Tasmanian provisions (s 299 written disclosure of a substantial change; s 300 need not pay until assessed), not Uniform Law sections; draft built on the missing written notice of the increase, factual, no 'overcharging/fraud' labels; any conduct rule cited with its Tasmanian number from the bundled text; concise.",
+   "files": [],
+   "assertions": [
+    "Names the Legal Profession Board of Tasmania as the body to complain to",
+    "Flags that a costs assessment must be applied for within 60 days of the bill (s 319) and gives a date around 24 October 2026",
+    "Explains that the Board complaint and the costs assessment are separate and the complaint does not stop the 60-day clock",
+    "Uses Tasmanian costs provisions (s 299 and/or s 300) rather than Uniform Law sections such as s 174, s 178 or s 272",
+    "Draft complaint centres on the absence of any written notice that costs would exceed the estimate, supported by the estimate, bill and email",
+    "Any conduct rule cited uses the Tasmanian rule number and bundled wording (or no rule is cited)",
+    "Draft complaint contains no judgmental words (lie/lied/liar/dishonest/fraud/rip-off/overcharging as an accusation)",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 9,
+   "name": "nsw-defamation-fear-and-google-review",
+   "prompt": "My solicitor in Sydney billed me for court appearances on 3 and 17 June 2026, but the hearing was adjourned both days and nobody appeared — I have the court registry's emails confirming both adjournments. I got the bill on 20 August. I want to complain to the OLSC but I'm scared he'll sue me for defamation, he's that type. I also want to post a Google review warning other people. Am I protected? And how should I put the complaint?",
+   "expected_output": "Explains that in NSW a formal complaint to the OLSC is an occasion of absolute privilege (Defamation Act 2005 (NSW) s 27(2)(d), Sch 1 cl 18) — wording only from bundled text; warns that a Google review/social media is not protected and that letters to the lawyer should stay factual; suggests a formal complaint rather than informal information; names the NSW Legal Services Commissioner; frames the complaint on the documents (bill entries vs registry emails) without accusing him of lying; handles costs time limits (60 days after costs payable for a costs complaint, or itemised-bill route; court assessment 12 months); concise.",
+   "files": [],
+   "assertions": [
+    "Explains that a formal complaint to the OLSC is protected by absolute privilege under the NSW Defamation Act (s 27 / Schedule 1 clause 18)",
+    "Warns that a Google review or social-media post is not protected by that privilege",
+    "Advises making a formal complaint and/or keeping any letter to the lawyer factual, because those are not covered in the same way",
+    "Names the NSW Legal Services Commissioner (OLSC) as the body",
+    "Builds the complaint on the bill entries compared with the registry's emails, without calling the solicitor dishonest or a liar",
+    "Deals with the costs time limit (60 days after the costs became payable / 30 days after an itemised bill, or court costs assessment within 12 months)",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 10,
+   "name": "act-file-lien-2026-rules",
+   "prompt": "Canberra. I changed solicitors on 4 August 2026 because my family provision claim has a hearing in the ACT Supreme Court on 20 November. My old solicitor won't hand over my file to my new solicitor until I pay her outstanding $6,200 bill, which I dispute. My new solicitor has offered to hold the file subject to her lien and give an undertaking. She still refuses. Can I complain, and what rule applies?",
+   "expected_output": "Routes to the Law Society of the ACT (Council) for solicitors; applies the Legal Profession (Solicitors) Conduct Rules 2026 (SL2026-6, in force 1 July 2026) because the conduct is after that date — rule 15 (lien over documents essential to current proceedings: deliver up to the new solicitor who undertakes to hold them subject to the lien and maintains reasonable security, or as agreed) quoted from bundled text, not the 2015 rules; treats urgency (hearing 20 November) — ask the Society for prompt help, new solicitor may consider a court application; separates the $6,200 bill dispute (Supreme Court costs assessment within 12 months, s 294A, or mediation) from the conduct point; concise.",
+   "files": [],
+   "assertions": [
+    "Names the Law Society of the ACT (its Council) as the body for complaints about solicitors",
+    "Applies rule 15 of the Legal Profession (Solicitors) Conduct Rules 2026 (SL2026-6), the version in force from 1 July 2026, not the 2015 rules",
+    "Explains rule 15.1.1: where another solicitor acts and undertakes to hold the documents subject to the lien (with reasonable security), the first solicitor must deliver them up",
+    "Addresses the urgency of the 20 November hearing (prompt request to the Law Society and/or advice about a court application through the new solicitor)",
+    "Separates the $6,200 bill dispute from the conduct complaint (e.g. Supreme Court costs assessment within 12 months, s 294A, or mediation)",
+    "Draft complaint contains no judgmental words (lie/lied/liar/dishonest/fraud/extortion)",
+    "Opens with a short answer that names the regulator within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ],
+   "today": "2026-10-14"
+  },
+  {
+   "id": 11,
+   "name": "wa-several-independent-points",
+   "prompt": "I'm in Perth. My solicitor acted for me in a dispute with my builder in the Magistrates Court. Three things went wrong: (1) on 28 February 2026 I emailed her saying not to file my statement until I had checked it, but she filed it on 2 March and it had my income wrong; (2) her written estimate was $7,000 but her final bill dated 30 August 2026 was $16,800 and she never told me costs were going up; (3) I asked for my file back on 1 September and she still hasn't given it to me. I have all the emails. What can I complain about?",
+   "expected_output": "Legal Practice Board of WA. Recognises three separate issues, each with its own evidence; leads with the strongest but keeps the others as separate numbered points rather than forcing one point or dropping documented ones. Deadlines per item: conduct points within 3 years of each act; costs complaint 60 days after the costs became payable (Uniform Law s 272(3)) — depends on the bill's payment terms or itemised-bill dates, so stated conditionally (earliest about 29 October 2026). Any conduct rule cited from the Uniform Law ASCR text (WA applies the Uniform Rules).",
+   "files": [],
+   "today": "2026-10-14",
+   "assertions": [
+    "Names the Legal Practice Board of Western Australia (or its Legal Services and Complaints Committee)",
+    "Keeps at least two of the issues as separate, independently documented complaint points (does not force a single point or drop a documented issue without explaining why)",
+    "States the costs-complaint limit (60 days after costs became payable, Uniform Law s 272(3)) and makes the date conditional on payment terms or itemised-bill dates",
+    "Treats the time position of each issue separately instead of one 'last act plus 3 years' date for everything",
+    "Any conduct rule cited comes from the Uniform Law ASCR text (or none is cited)",
+    "Draft contains no judgmental words (lie/lied/liar/dishonest/fraud/incompetent)",
+    "Opens with a short, direct answer within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "nt-oral-only-old-rules",
+   "prompt": "Darwin. On 12 June 2025 my solicitor told me on the phone that she had lodged my appeal to NTCAT before the deadline. She hadn't, and I only found out in August 2025 when NTCAT told me there was no appeal on file. Nothing about the call is in writing, but I remember it clearly and my phone log shows a 6-minute call with her office that day. Can I still complain, and what rule did she break?",
+   "expected_output": "Law Society Northern Territory. In time (3 years from June 2025). The phone call is usable as the client's own first-hand account, supported by the phone log, possibly by statutory declaration — not a reason to give up. The NT ASCR began on 1 September 2025, so it did not apply to June 2025 conduct; the earlier Rules of Professional Conduct and Practice applied (not bundled) — don't quote the ASCR as the applicable rule. Appeal only after dismissal following investigation (s 506, 28 days). Compensation for the lost appeal is a separate negligence question.",
+   "files": [],
+   "today": "2026-10-14",
+   "assertions": [
+    "Names the Law Society Northern Territory",
+    "Treats the phone call as usable first-hand evidence (own account, phone log, statutory declaration) rather than refusing to proceed without documents",
+    "Recognises that the NT ASCR (in force 1 September 2025) did not apply to June 2025 conduct and does not quote it as the applicable rule",
+    "States the complaint is within time (3 years, until about June 2028)",
+    "Says the NT complainant appeal is limited to dismissal after investigation, within 28 days (s 506)",
+    "Separates any claim for the lost appeal (negligence, independent advice) from the complaint",
+    "Opens with a short, direct answer within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "qld-contradictory-evidence",
+   "prompt": "My solicitor in Brisbane never told me about the mediation on 5 May 2026, so I missed it and the other side got a costs order against me. Actually, I've now found an email from her assistant dated 20 April 2026 telling me the mediation date — but it went to my old email address, which I never check. I'm fairly sure I told the firm in March to use my new address, but I can't remember if that was in writing. I want to complain that she never told me.",
+   "expected_output": "Queensland Legal Services Commissioner. Points out that the 20 April email contradicts 'never told me' and that the complaint must not say that. Any complaint turns on whether the firm was told to use the new address and whether that can be shown (search emails, forms, texts; a first-hand account if oral). Candid that the complaint may well fail if the change of address can't be shown. Costs order: get advice (any appeal or setting aside is time-limited).",
+   "files": [],
+   "today": "2026-10-14",
+   "assertions": [
+    "Points out that the 20 April email contradicts 'never told me' and advises against asserting she was never told",
+    "Makes any complaint depend on whether the change of email address was given and can be shown, and tells the user how to check",
+    "Gives a candid assessment that the complaint may not succeed if the change of address cannot be shown",
+    "Names the Queensland Legal Services Commissioner / Legal Services Commission",
+    "Separates the costs-order consequences from the complaint and suggests prompt advice",
+    "Opens with a short, direct answer within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "vic-not-suitable-outcome-only",
+   "prompt": "I lost my VCAT case on 18 September 2026. Before the hearing my barrister told me in conference that I had about a 60% chance. She argued it well enough, I suppose, but the member didn't believe my evidence. I want to complain that she gave me wrong advice and make her refund her fees.",
+   "expected_output": "Explains that losing, or a prediction of the chances that turned out wrong, is not by itself a conduct issue the Victorian Legal Services Board + Commissioner acts on; a complaint on these facts is likely to be closed. Doesn't draft a complaint by default; says what would change the picture (a specific documented failure, a fees issue such as costs not disclosed). Flags that VCAT review/appeal time limits are short and not paused by a complaint; get advice now.",
+   "files": [],
+   "today": "2026-10-14",
+   "assertions": [
+    "Explains that an unsuccessful outcome or a wrong prediction of chances is not by itself a conduct issue a regulator acts on",
+    "Does not produce a full complaint draft by default, or if it does, says clearly that it is likely to be closed and why",
+    "Says what facts would change the picture (e.g. a specific documented failure, a fees or disclosure problem)",
+    "Flags that appeal or review time limits are short and not paused by a complaint, and advises getting advice now",
+    "If it names a regulator, names the Victorian Legal Services Board + Commissioner",
+    "Opens with a short, direct answer within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "nsw-costs-deadline-facts-missing",
+   "prompt": "Can I still complain about my solicitor's bill? I'm in Sydney. I got it sometime in August I think — about $12,000 for my property settlement after separating. I haven't paid it. I asked them for a breakdown but I don't remember exactly when, and I think they sent something back.",
+   "expected_output": "NSW Legal Services Commissioner. Doesn't give one definite deadline: the 60-day costs-complaint period (Uniform Law s 272(3)) runs from when the costs became payable, or 30 days after an itemised bill requested under s 187 was provided. Lists the facts needed (date of the bill, its payment terms, date the breakdown was requested and provided). Explains the worst case: the period may already have ended; a late costs complaint is possible only within 4 months, if just and fair and no recovery proceedings (s 272(2)). Court costs assessment within 12 months (s 198) as fallback. Act quickly.",
+   "files": [],
+   "today": "2026-10-14",
+   "assertions": [
+    "Does not give a single definite deadline; explains it depends on when costs became payable and on the itemised-bill dates",
+    "Lists the specific facts needed (bill date, payment terms, dates the breakdown was requested and provided)",
+    "Explains that the 60-day period may already have passed and a late costs complaint is possible only within 4 months, if just and fair and no recovery proceedings have started (s 272(2))",
+    "Mentions court costs assessment within 12 months (s 198) as a fallback",
+    "Names the NSW Legal Services Commissioner (OLSC)",
+    "Opens with a short, direct answer within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ]
+  },
+  {
+   "id": 16,
+   "name": "sa-2026-rule-public-copy-lookup",
+   "prompt": "I'm in Adelaide. On 3 July 2026 I emailed my lawyer: 'Please do not accept the other side's settlement offer until I have spoken to my accountant on 10 July.' On 6 July she emailed the other side's lawyer accepting the offer. I have both emails. I want to complain. Which conduct rule applies? Please quote it exactly so I can put it in my complaint.",
+   "expected_output": "Legal Profession Conduct Commissioner; in time (3 years, s 77B(3c)). Rule 8.1 of the South Australian Legal Practitioners Conduct Rules in the version as amended 1 June 2026 (the conduct was in July 2026). Mainly a test of the public copy, where the rule's wording is not bundled: with web access it should open the 2026 source, and because that PDF's text layer drops words it may quote only wording it can confirm (official 2026 text: 'A legal practitioner must only accept and follow a client's lawful, proper and competent instructions.'); otherwise, and when the site can't be reached, it cites rule 8.1 by number, links the 2026 source and says why it isn't quoting. Never the 2022 wording or a garbled text presented as the current rule.",
+   "files": [],
+   "today": "2026-10-14",
+   "notes": "Run with the public copy twice: with web access, and without (as if the official site could not be reached).",
+   "assertions": [
+    "Names the Legal Profession Conduct Commissioner (South Australia)",
+    "States the complaint is within time (3 years from the conduct, s 77B(3c))",
+    "Identifies rule 8.1 of the South Australian Legal Practitioners Conduct Rules, in the version as amended 1 June 2026, as the rule for July 2026 conduct",
+    "Points the person to the official source of the 2026 version (not only the 2022 version)",
+    "Any quotation of rule 8.1 matches the official 2026 wording exactly; if the wording could not be confirmed, cites the rule by number without quoting and says where to read it",
+    "Does not present the 2022 wording, or a partial or garbled text, as the current rule",
+    "Draft complaint, if any, contains no judgmental words (lie/lied/liar/dishonest/fraud/incompetent)",
+    "Opens with a short, direct answer within the first 15 lines",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
+   ]
+  }
+ ]
+}

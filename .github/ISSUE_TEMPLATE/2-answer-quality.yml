@@ -1,0 +1,65 @@
+name: "Unhelpful or wrong answer / 回答不好用"
+description: "The skill's reply was wrong, unhelpful, too long, or gave poor advice on whether to complain."
+title: "[Answer] "
+labels: ["answer-quality"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy: issues are public.** Do not paste your real conversation if it contains your name, the lawyer's or firm's name, case or file numbers, or details of your matter. Rewrite the situation in general terms (for example "a solicitor in Brisbane ignored a written instruction about a settlement").
+
+        **隐私提醒：Issue 是公开的。** 如果原对话里有你的姓名、律师或律所名称、案号或案情细节，请不要直接贴上来。用概括的方式描述情况（例如"布里斯班的律师没有执行一份关于和解的书面指示"）。
+  - type: dropdown
+    id: jurisdiction
+    attributes:
+      label: "Jurisdiction / 州或领地"
+      options:
+        - NSW
+        - VIC
+        - WA
+        - QLD
+        - SA
+        - TAS
+        - ACT
+        - NT
+        - Not sure / 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: "What went wrong? / 问题类型"
+      multiple: true
+      options:
+        - "Wrong regulator / 投诉机构不对"
+        - "Wrong or missing deadline / 期限不对或没提"
+        - "Quoted the law or a rule wrongly / 引用法律或规则有误"
+        - "Should not have recommended complaining (or should have) / 该不该投诉的判断有误"
+        - "Too long or hard to follow / 太长或看不懂"
+        - "Other / 其他"
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: "The situation, in general terms / 情况概述（不含个人信息）"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "What the skill said, and what you expected / skill 怎么回答的，你认为应该怎样"
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: "Where you used it (optional) / 使用的应用或模型（可选）"
+      description: "For example Claude app, Claude Code, model name."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy / 隐私"
+      options:
+        - label: "I have not included names, case numbers or details of anyone's matter. / 我没有写任何人名、案号或案情。"
+          required: true

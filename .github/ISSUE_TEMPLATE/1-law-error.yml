@@ -1,0 +1,54 @@
+name: "Wrong law, deadline or contact detail / 法律、期限或联系方式有误"
+description: "Something in the skill is legally wrong or out of date. Please include the official source."
+title: "[Law] "
+labels: ["law-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy: issues are public.** Do not include your name, the lawyer's or firm's name, case or file numbers, or the details of your own matter. Describe only the general problem in the skill.
+
+        **隐私提醒：Issue 是公开的。** 请不要写你的姓名、律师或律所名称、案号，也不要写你自己的案情，只描述 skill 里的问题本身。
+
+        A wrong time limit can make someone miss a deadline, so these reports are treated as urgent.
+  - type: dropdown
+    id: jurisdiction
+    attributes:
+      label: "Jurisdiction / 州或领地"
+      options:
+        - NSW
+        - VIC
+        - WA
+        - QLD
+        - SA
+        - TAS
+        - ACT
+        - NT
+        - Several / all
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What is wrong? / 哪里有误？"
+      description: "For example: the time limit, a section number, a contact detail, or which version of a rule applies."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Official source (link) / 官方来源链接"
+      description: "The legislation website, the regulator's own page, or the rule-maker's publication that shows the correct position."
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: "Where in the skill? (optional) / 在 skill 的哪个文件或哪句话"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy / 隐私"
+      options:
+        - label: "I have not included names, case numbers or details of anyone's matter. / 我没有写任何人名、案号或案情。"
+          required: true
