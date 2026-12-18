@@ -158,8 +158,8 @@ I refer to my complaint dated [date]. I provide [n] further documents relevant t
 adds no new allegation.
 1. [Document, date] (Attachment S1) states: "[full sentence]".
 2. By contrast, [document, date] (Attachment S2) states: "[full sentence, with any qualifying words]".
-I raise these documents because they are relevant to the consistency and clarity with which [issue] was
-addressed. I do not ask the [Regulator] to draw any conclusion beyond what the documents show.
+These documents relate to [issue] (section [n] of my complaint). I set them out side by side without
+comment and leave any conclusion to the [Regulator].
 ```
 
 Best sent after the regulator has the lawyer's response (R28).
@@ -167,11 +167,14 @@ Best sent after the regulator has the lawyer's response (R28).
 ## T8 — Follow-up
 
 ```text
-I refer to my complaint lodged on [date] (reference [ ]). My last contact with your office was on [date].
-I would be grateful if you could let me know (1) the current stage of the complaint and (2) [whether the
-practitioner's response has been received / whether you need anything further from me]. I remain
-available to provide any further information.
+I refer to my complaint lodged on [date] (reference [ ]). My last contact with your office was on [date]
+[, when I was told [what]]. I would be grateful if you could let me know (1) the current stage of the
+complaint, (2) [whether the practitioner's response has been received / whether you need anything further
+from me], and (3) when the next step is likely. I understand you may not be able to share the details of
+an investigation. I remain available to provide any further information.
 ```
+
+Notes: send it once the regulator's own stated time (state file) has passed, then at reasonable intervals. Ask only about the process: no new argument, and no complaint about the delay in the same letter. Quote the latest reference number (an enquiry can get a new number when it becomes a formal complaint; mention the earlier one too) and keep a dated note of every contact (R28).
 
 ## T9 — Before complaining
 

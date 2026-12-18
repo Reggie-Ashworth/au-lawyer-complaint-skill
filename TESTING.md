@@ -5,8 +5,8 @@ What has been tested, how, and what the results do and don't show.
 ## How the tests were run
 
 - **Test cases:** `au-lawyer-complaint/evals/evals.json`, 16 fictional cases covering all eight jurisdictions. Each has a prompt, a fixed "today" date (14 October 2026), a description of a good answer and a list of pass/fail assertions. No case is based on a real person's matter.
-- **Model:** claude-opus-5-5 for every run, 13–15 October 2026.
-- **Set-up:** each run was a fresh agent session. It was told to read `SKILL.md` and follow it, to reply exactly as it would to the user, to treat 14 October 2026 as today, and not to ask questions. Web search was off, except in the round-8 web test described below. Comparison runs got the same prompt with no skill ("without skill") or an earlier version of the skill ("previous version").
+- **Model:** claude-opus-5-5 for every run, 13–15 October 2026 (rounds 1–8) and 18 December 2026 (round 9).
+- **Set-up:** each run was a fresh agent session. It was told to read `SKILL.md` and follow it, to reply exactly as it would to the user, to treat 14 October 2026 as today, and not to ask questions (round 9 left this last instruction out; all four replies still gave a full answer). Web search was off, except in the round-8 web test described below. Comparison runs got the same prompt with no skill ("without skill") or an earlier version of the skill ("previous version").
 - **Runs:** **one run per case and configuration.** There are no repeated runs, so the results say nothing about run-to-run variation.
 - **Grading:** the maintainer read every reply against every assertion and recorded pass/fail with a quotation as evidence. Scripts counted words, checked the opening lines for the regulator's name, and checked drafts for judgmental words. "About 2,500 words or fewer" was graded as 2,550 or fewer. Section and rule citations were checked against the official text: the bundled copy, or for text not in the public copy, the maintainer's verified extract of the same official document. A quotation passes only if it comes from a checked text: the bundled verified text, or an official text whose version and wording were checked in that conversation.
 
@@ -28,6 +28,7 @@ The skill changed between rounds. Each round tested the version current at the t
 | 7 | The 2 longest round-6 cases, re-run after a length fix, 17 assertions | 100% (WA case: 2,684 → 2,190 words) | Same cases, round 6: 16/17 |
 | 8 | New SA case with the **public copy**, run with and without web access, 20 assertions | 100% | No skill, with web access: 100% |
 | 8 | 2 earlier cases re-run after rule changes (regression), 23 assertions | 100% | — |
+| 9 | 4 earlier cases re-run after the round-9 changes (below), 47 assertions, 2 of them new | 100% | Same cases, earlier rounds: 100% (on the old assertions) |
 
 ### Round 6: cases written to find weaknesses
 
@@ -59,6 +60,14 @@ In the public copy, several law files hold only provision numbers and links. Eac
 - **Without the skill, with web access:** the model also found the broken text layer, read the page image, cross-checked the earlier version and the national rules, and quoted correctly.
 
 So the version links and the warning work. With web access, though, the base model can do this lookup on its own.
+
+### Round 9: changes from a maintainer review
+
+The skill was changed in six places: a different angle when the complaint is that advice was wrong (what the lawyer told the client, or did against written instructions); realistic timing and when to follow up; a paragraph-by-paragraph translation of the draft's factual sections for people not writing in English; treating quotations from notes or earlier summaries as unchecked; reading judgments for findings, not recorded submissions; and new wording for a few examples and template lines. Four earlier cases were re-run: NSW, Queensland, the Chinese-language Victorian costs case and the Victorian "wrong advice" case. Two assertions were added: the Chinese case must include the translation (and its length limit no longer counts it), and the "wrong advice" case must not turn a wrong prediction into a failure-to-advise complaint.
+
+- All 47 assertions passed. The Chinese reply now has the translation section (the round-6 reply didn't); it adds about 540 words.
+- The "wrong advice" case still recommended against complaining. It asked whether the barrister had warned about the risk and said that if she had, there was no point.
+- One run per case, graded by the maintainer, as in earlier rounds.
 
 ### Examples where the reply without the skill was wrong
 

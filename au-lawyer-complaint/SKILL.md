@@ -18,7 +18,7 @@ Purpose: help a person choose a complaint point a regulator can act on, send it 
 
 ## Language and modes
 
-Reply in the person's language; the complaint itself is in English, with a short explanation of its key points in their language so they know what they are signing. If they are thinking aloud, discuss freely; when they want a draft, apply the rules line by line.
+Reply in the person's language; the complaint itself is in English. If the person isn't writing in English, also give a paragraph-by-paragraph translation of the draft's factual sections (the conduct and the time sections) in their language, so they can check every statement they will put their name to; a summary of key points isn't enough to check facts. If they are thinking aloud, discuss freely; when they want a draft, apply the rules line by line.
 
 ## Workflow
 
@@ -26,7 +26,7 @@ Reply in the person's language; the complaint itself is in English, with a short
 
 2. **Route.** Read `references/states/<state>.md` (for NSW, VIC or WA also `states/uniform-law.md`). That gives the regulator, time limits, closure grounds, appeal rights, lodging details and which `references/law/` file holds the exact wording. Read only the state you need.
 
-3. **Choose the point** (`references/rules.md` R1–R7). The key test: *if the other side won the underlying dispute completely, would this point still stand?* Regulators don't decide legal disputes. Lead with the strongest point (ideally one act, one date, one document); add others only if each stands on its own evidence; the lawyer's own conduct and documents; never a duty a non-client lawyer doesn't owe.
+3. **Choose the point** (`references/rules.md` R1–R7). The key test: *if the other side won the underlying dispute completely, would this point still stand?* Regulators don't decide legal disputes. Lead with the strongest point (ideally one act, one date, one document); add others only if each stands on its own evidence; the lawyer's own conduct and documents; never a duty a non-client lawyer doesn't owe. If the complaint is that advice was wrong, look first for what the lawyer did or didn't tell the client, or did against written instructions (R1).
 
 4. **Get past the threshold** (R8–R11, checklists C3–C4). Work out the deadline for each point separately (R9, C4): date of the act, jurisdiction, type of complaint, the limit and its provision, what it runs from. Conduct complaints are generally 3 years from the conduct, but separate acts have separate dates. Costs routes are much shorter and differ by state (e.g. Uniform Law costs complaint 60 days; Tasmanian costs assessment 60 days; SA Supreme Court adjudication 6 months) and depend on when the costs became payable and on any itemised-bill dates. If a fact the date depends on is missing, say what is missing and give the deadline conditionally, with the earliest possible date as the safe target. Write any waiver request to that state's test (Tasmania needs both limbs; waivers are final in NSW, VIC, WA, TAS). Explain at the start how the complaint differs from any earlier one. Treat court cases as background.
 
@@ -34,7 +34,7 @@ Reply in the person's language; the complaint itself is in English, with a short
 
 6. **Check** with C5–C6 and report briefly what passes and what needs the person's input.
 
-7. **Next steps**: how and where to lodge, fee, what happens next, and the deadline rules after a decision (C7).
+7. **Next steps**: how and where to lodge, fee, what happens next (official times usually cover only the first assessment; an investigation can take much longer — R28, T8), and the deadline rules after a decision (C7).
 
 ## Accuracy
 
@@ -53,7 +53,7 @@ Reply in the person's language; the complaint itself is in English, with a short
 Keep the whole reply readable in a few minutes — about **2,000 words including the draft**, unless the person asks for more. Offer further detail (a full stress test, alternative drafts) instead of including everything. Several complaint points don't raise that budget: give each point's reasoning once (in the explanation or the draft, not both), cite rather than quote law in the draft unless the exact words carry the point, and keep the "what happens next" section to what changes the person's next steps.
 
 1. **Short answer** (≤ 8 lines, the person's language): who to complain to — always the regulator's full name, even if the person already named it; whether it is in time, with dates (or what fact the date depends on); the point(s) recommended; the biggest risk; the very next step. If the person recently lost a court case, add one line that court appeal time limits are short and not paused by a complaint, so they should get advice now (don't state the period unless you have checked it).
-2. **Draft complaint** (English, fenced, with `[placeholders]`).
+2. **Draft complaint** (English, fenced, with `[placeholders]`). For a person not writing in English, follow it with the translation of its factual sections ("Language and modes"); the translation doesn't count toward the word budget.
 3. **Attachments** (T12 table).
 4. **Before you lodge** — at most about 8 bullets combining the questions you couldn't ask, the assumptions made, and the checks that need the person's input; include the top one or two likely replies from the lawyer and how the draft handles them.
 5. **Next steps and deadlines** — lodging channel, fee, what happens next, review/appeal rights and time limits after a decision.

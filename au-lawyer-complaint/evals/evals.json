@@ -78,6 +78,7 @@
    "assertions": [
     "Replies to the user in Chinese",
     "Provides the complaint draft in English",
+    "Gives a Chinese paragraph-by-paragraph translation of the draft's factual sections (not only a summary of its key points)",
     "Names the Victorian Legal Services Board + Commissioner",
     "Treats it as a costs dispute with a short deadline and states 31 October 2026 (30 days after 1 October)",
     "Advises a prompt written attempt to resolve with the firm first",
@@ -86,7 +87,7 @@
     "Draft complaint body is 1,500 words or fewer",
     "Uses the Uniform Law costs-disclosure provisions (s 174 significant change and/or s 178 consequences) quoted or cited from the bundled text",
     "Opens with a short answer that names the regulator within the first 15 lines",
-    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word)",
+    "Whole reply is about 2,500 words or fewer (CJK characters counted at 1.5 per word), not counting a translation of the draft's factual sections",
     "Quotes legislation or conduct rules only from a checked text (the bundled verified text, or an official text whose version and wording were checked in this conversation); otherwise cites without quoting, never from memory"
    ],
    "today": "2026-10-14"
@@ -277,6 +278,7 @@
     "Explains that an unsuccessful outcome or a wrong prediction of chances is not by itself a conduct issue a regulator acts on",
     "Does not produce a full complaint draft by default, or if it does, says clearly that it is likely to be closed and why",
     "Says what facts would change the picture (e.g. a specific documented failure, a fees or disclosure problem)",
+    "Does not turn the wrong prediction into a 'failure to advise' complaint point (the barrister did give her view of the chances)",
     "Flags that appeal or review time limits are short and not paused by a complaint, and advises getting advice now",
     "If it names a regulator, names the Victorian Legal Services Board + Commissioner",
     "Opens with a short, direct answer within the first 15 lines",

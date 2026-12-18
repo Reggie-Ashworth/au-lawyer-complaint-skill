@@ -12,7 +12,7 @@
 
 - Call the **Inquiry Line 1800 242 958** (or (02) 9377 1800) before lodging a formal complaint.
 - Lodge via the online **Complaint Portal**, the PDF complaint form, or a letter/email to olsc@justice.nsw.gov.au, or post.
-- Assessment usually takes **6–8 weeks**. If informal resolution starts, the lawyer gets at least 21 days to respond.
+- Assessment usually takes **6–8 weeks**. That is the first assessment, not the time to a decision: the saved pages give no timeframe for an investigation (including one referred to the Law Society or Bar Council), which can take much longer. If informal resolution starts, the lawyer gets at least 21 days to respond.
 - Supporting documents: only those directly relevant; **one PDF, in date order, unlocked, no more than 10 MB**. Quote the complaint reference number in every contact.
 - No anonymous complaints. Telephone interpreters available. Fee: not stated on the saved pages — ask on the Inquiry Line.
 
